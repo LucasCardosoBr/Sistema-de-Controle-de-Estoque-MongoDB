@@ -110,7 +110,3 @@ O MongoDB roda no container `database_services-mongo-1` (porta 27017) da VM.
 - **Coleções vazias na splash screen:** rode o script de migração (passo 4).
 - **`externally-managed-environment` no pip:** use o ambiente virtual (`python3 -m venv .venv`) como no passo 2.
 - **Erro de autenticação no MongoDB:** se o container exigir usuário e senha, use `MONGO_URI=mongodb://usuario:senha@localhost:27017`.
-
-## Vídeo demonstrativo
-
-<!-- Cole aqui o link do vídeo no YouTube -->
